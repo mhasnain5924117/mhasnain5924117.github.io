@@ -245,7 +245,7 @@
           <div>
             <h2>About</h2>
             <p>I am a PhD candidate in the J. Mike Walker '66 Department of Mechanical Engineering at Texas A&amp;M University, working with Dr. N. K. Anand in the Computational Heat Transfer Laboratory. My research sits at the intersection of scientific machine learning and computational transport phenomena: I build graph-based neural surrogates that respect conservation laws, learn from unstructured CFD meshes, and generalize across geometries and operating conditions, and I use them in design and analysis of thermal-fluid systems while keeping the reliability of first-principles solvers.</p>
-            <p>Before Texas A&amp;M, I completed an MS in Mechanical Engineering at Georgia Southern University with Dr. Hayri Sezer in the Fire and Energy (FireGY) Laboratory, where I developed finite-volume models of coupled heat and mass transfer in metal hydride hydrogen storage reactors and a three-dimensional model of gypsum board under fire, validated against experiments on a National Institute of Justice-funded project, and contributed to a heat-transfer model of tree stems. I am a first-generation college graduate, and mentoring students who are new to research is a central part of how I work. I am completing the Texas A&amp;M Graduate Mentoring Academy (all six milestone badges earned; Fellow designation expected December 2026) and the Academy for Future Faculty (in progress, through May 2027).</p>
+            <p>Before Texas A&amp;M, I completed an MS in Mechanical Engineering at Georgia Southern University with Dr. Hayri Sezer in the Fire and Energy (FireGY) Laboratory, where I developed finite-volume models of coupled heat and mass transfer in metal hydride hydrogen storage reactors and a three-dimensional model of gypsum board under fire, validated against experiments on a National Institute of Justice-funded project, and contributed to a heat-transfer model of tree stems. I am a first-generation college graduate, and mentoring students who are new to research is a central part of how I work. I completed the Texas A&amp;M Graduate Mentoring Academy (all six milestone badges earned; Fellow designation issued December 8, 2026) and the Academy for Future Faculty.</p>
             <h3 class="subheading">Education</h3>
             <ol class="edu-list">
               <li>
@@ -285,7 +285,7 @@
               <dt>Advisor</dt>
               <dd>Dr. N. K. Anand, Computational Heat Transfer Laboratory</dd>
               <dt>Publications</dt>
-              <dd>10 peer-reviewed: 7 journal articles (6 published, 1 accepted), 3 refereed conference papers; 2 under review; 100+ citations, h-index 4 (Google Scholar, as of Dec 2026) (<a href="#publications">list</a>)</dd>
+              <dd>10 peer-reviewed: 7 journal articles, 3 refereed conference papers; 2 under review; 100+ citations, h-index 4 (Google Scholar, as of Dec 2026) (<a href="#publications">list</a>)</dd>
               <dt>Teaching</dt>
               <dd>Teaching assistant for 5 courses across Texas A&amp;M and Georgia Southern, including MEEN 344 Fluid Mechanics (90+ students)</dd>
               <dt>Peer review</dt>
@@ -308,9 +308,9 @@
               <div class="area-body">
                 <p class="area-index">Area 1</p>
                 <h3>Geometry-generalizable graph neural surrogates</h3>
-                <p>I design graph neural network surrogates that operate on unstructured CFD meshes and stay accurate when the geometry or the Reynolds number changes. ResMLP-GCN, published in <em>Physics of Fluids</em> (2025), predicts coupled flow and temperature fields from OpenFOAM training data. Temperature errors were below 8% when forecasting to twice the training time, below 14% on the double lid-driven cavity at extrapolated Reynolds numbers up to 3000, and below 3% on backward-facing-step reattachment length. A physics-regularized surrogate, accepted in <em>Physics of Fluids</em> (2026), was trained on one step height and predicted reattachment lengths and velocity fields for step heights varied by ±40% and for flow conditions outside that training set. I presented this work at WCCM-ECCOMAS 2026 and ASME IMECE 2025.</p>
+                <p>I design graph neural network surrogates that operate on unstructured CFD meshes and stay accurate when the geometry or the Reynolds number changes. ResMLP-GCN, published in <em>Physics of Fluids</em> (2025), predicts coupled flow and temperature fields from OpenFOAM training data. Temperature errors were below 8% when forecasting to twice the training time, below 14% on the double lid-driven cavity at extrapolated Reynolds numbers up to 3000, and below 3% on backward-facing-step reattachment length. A physics-regularized surrogate, published in <em>Physics of Fluids</em> (2026), was trained on one step height and predicted reattachment lengths and velocity fields for step heights varied by ±40% and for flow conditions outside that training set. I presented this work at WCCM-ECCOMAS 2026 and ASME IMECE 2025.</p>
                 <ul class="area-links">
-                  <li><a href="https://doi.org/10.1063/5.0292956" target="_blank" rel="noopener">Physics of Fluids 37, 107138 (2025)</a> · <a href="https://dx.doi.org/10.2139/ssrn.6446623" target="_blank" rel="noopener">SSRN preprint (accepted, <em>Physics of Fluids</em>)</a></li>
+                  <li><a href="https://doi.org/10.1063/5.0292956" target="_blank" rel="noopener">Physics of Fluids 37, 107138 (2025)</a> · <a href="https://doi.org/10.1063/5.0360488" target="_blank" rel="noopener">Physics of Fluids 38, 123614 (2026)</a> · <a href="https://dx.doi.org/10.2139/ssrn.6446623" target="_blank" rel="noopener">SSRN preprint</a></li>
                 </ul>
               </div>
               <figure class="area-figure">
@@ -319,8 +319,8 @@
               </figure>
               <div class="area-videos">
                 <article class="project-card project-card-media">
-                  <h4>Backward-facing step, accepted in Physics of Fluids</h4>
-                  <div class="media-switch" role="group" aria-label="Media for backward-facing step, accepted in Physics of Fluids">
+                  <h4>Backward-facing step, published in Physics of Fluids</h4>
+                  <div class="media-switch" role="group" aria-label="Media for backward-facing step, published in Physics of Fluids">
                     <button type="button" class="is-active" data-media="animation" aria-pressed="true">Animation</button>
                     <button type="button" data-media="figure" aria-pressed="false">Paper figure</button>
                   </div>
@@ -333,7 +333,7 @@
                     <a class="figure-link project-figure" hidden href="assets/images/figures/fig-bfs-geometry-generalization.png" target="_blank" rel="noopener"><img src="assets/images/figures/fig-bfs-geometry-generalization.png" alt="Scatter of GNN-predicted versus OpenFOAM reattachment length colored by step height, with most points inside a 10 percent band, and box plots of relative error versus Reynolds number" width="1008" height="438" loading="lazy" /></a>
                   </div>
                   <p>Illustrative animation. The paper reports reattachment across step heights varied by ±40%.</p>
-                  <p class="pub-why"><a href="https://dx.doi.org/10.2139/ssrn.6446623" target="_blank" rel="noopener">SSRN preprint</a> · accepted, <em>Physics of Fluids</em> (2026).</p>
+                  <p class="pub-why"><a href="https://doi.org/10.1063/5.0360488" target="_blank" rel="noopener">Physics of Fluids 38, 123614 (2026)</a> · <a href="https://dx.doi.org/10.2139/ssrn.6446623" target="_blank" rel="noopener">SSRN preprint</a>.</p>
                   <p class="project-actions">
                     <button
                       type="button"
@@ -345,7 +345,7 @@
                       data-vtt="assets/videos/bfs-geometry-generalization.vtt"
                       data-title="Generalizing beyond a single geometry"
                       data-sub="A physics-regularized graph neural surrogate trained on one step height predicts recirculation and reattachment as the step height changes."
-                      data-links="[{&#34;label&#34;: &#34;Preprint (SSRN)&#34;, &#34;href&#34;: &#34;https://dx.doi.org/10.2139/ssrn.6446623&#34;}]"
+                      data-links="[{&#34;label&#34;: &#34;Physics of Fluids 38, 123614 (2026)&#34;, &#34;href&#34;: &#34;https://doi.org/10.1063/5.0360488&#34;}, {&#34;label&#34;: &#34;Preprint (SSRN)&#34;, &#34;href&#34;: &#34;https://dx.doi.org/10.2139/ssrn.6446623&#34;}]"
                     >Enlarge animation</button>
                     <span aria-hidden="true">·</span>
                     <a href="assets/videos/bfs-geometry-generalization-1080p.mp4" download>Full HD (MP4)</a>
@@ -534,7 +534,7 @@
           <h3 class="subheading">Journal articles <span class="heading-count">7</span></h3>
           <ol class="pub-list">
             <li><strong>M. Hasnain</strong>, N. K. Anand, A. Srinivasa. MIGONet: A multiple-input graph neural operator with solver-free discrete manufactured-solution training. <em>Transport Phenomena</em>, 1(4), Article 20260133, published online December 2, 2026. <a class="doi" href="https://doi.org/10.1515/tp-2026-0133" target="_blank" rel="noopener">doi:10.1515/tp-2026-0133</a> · <a class="doi" href="https://arxiv.org/abs/2611.05876" target="_blank" rel="noopener">arXiv:2611.05876</a></li>
-            <li><strong>M. Hasnain</strong>, N. K. Anand, P. Kumar, A. Srinivasa, S. Ji. A physics-regularized graph neural surrogate for flow and geometric parameters extrapolation over a backward-facing step flow. <em>Physics of Fluids</em>, Accepted November 2026. <span class="pub-status">To appear</span> <a class="doi" href="https://dx.doi.org/10.2139/ssrn.6446623" target="_blank" rel="noopener">SSRN preprint doi:10.2139/ssrn.6446623</a></li>
+            <li><strong>M. Hasnain</strong>, N. K. Anand, P. Kumar, A. Srinivasa, S. Ji. A physics-regularized graph neural surrogate for flow and geometric parameters extrapolation over a backward-facing step flow. <em>Physics of Fluids</em>, 38(12), 123614, 2026. <a class="doi" href="https://doi.org/10.1063/5.0360488" target="_blank" rel="noopener">doi:10.1063/5.0360488</a> · <a class="doi" href="https://dx.doi.org/10.2139/ssrn.6446623" target="_blank" rel="noopener">SSRN preprint doi:10.2139/ssrn.6446623</a></li>
             <li>M. U. Khan, <strong>M. Hasnain</strong>, H. Sezer, S. P. Kozhumal, M. K. Selvaraj, A. Simeoni. Predictive heat transfer model for fire-induced injuries in tree stems. <em>International Communications in Heat and Mass Transfer</em>, 180 (Part 3), 112653, 2026. <a class="doi" href="https://doi.org/10.1016/j.icheatmasstransfer.2026.112653" target="_blank" rel="noopener">doi:10.1016/j.icheatmasstransfer.2026.112653</a></li>
             <li><strong>M. Hasnain</strong>, H. Sezer, S. P. Kozhumal. Predicting thermal response of gypsum board under various heat flux configurations: A three-dimensional mathematical model. <em>International Journal of Thermal Sciences</em>, 221, 110457, 2026. <a class="doi" href="https://doi.org/10.1016/j.ijthermalsci.2025.110457" target="_blank" rel="noopener">doi:10.1016/j.ijthermalsci.2025.110457</a></li>
             <li><strong>M. Hasnain</strong>, H. Sezer, J. H. Mason. Mathematical modeling of heat and mass transfer in metal hydride hydrogen storage systems: A comprehensive review. <em>Renewable and Sustainable Energy Reviews</em>, 226, 116294, 2026. <a class="doi" href="https://doi.org/10.1016/j.rser.2025.116294" target="_blank" rel="noopener">doi:10.1016/j.rser.2025.116294</a></li>
@@ -611,8 +611,8 @@
               <p class="section-intro">I teach the way I was taught best: by meeting students where they are, connecting every derivation to a physical consequence they can picture, and building a classroom in which asking a basic question is normal. My goal is for students to leave a course able to set up a problem from first principles, choose a numerical method deliberately, and check whether the answer makes physical sense.</p>
               <h3 class="subheading">Pedagogical training</h3>
               <ul class="tight">
-                <li><strong>Graduate Mentoring Academy</strong>, Texas A&amp;M Graduate and Professional School, September–December 2026. All six milestone badges earned September 30–November 20, 2026 (Promoting Professional Development, Fostering Independence, Supporting Well-Being, Assessing Understanding, Aligning Expectations, and Maintaining Effective Communication). Capstone December 8, 2026; Mentoring Academy Fellow designation expected December 2026.</li>
-                <li><strong>Academy for Future Faculty</strong>, Texas A&amp;M Center for Teaching Excellence, Fall 2026–May 2027 (in progress, expected May 2027). Year-long program on evidence-based teaching, course design, and a teaching portfolio with philosophy statement, sample syllabus, and course blueprint.</li>
+                <li><strong>Graduate Mentoring Academy</strong>, Texas A&amp;M Graduate and Professional School, September–December 2026. All six milestone badges earned September 30–November 20, 2026 (Promoting Professional Development, Fostering Independence, Supporting Well-Being, Assessing Understanding, Aligning Expectations, and Maintaining Effective Communication). Capstone December 8, 2026; Mentoring Academy Fellow designation issued December 8, 2026.</li>
+                <li><strong>Academy for Future Faculty</strong>, Texas A&amp;M Center for Teaching Excellence (completed). Year-long program on evidence-based teaching, course design, and a teaching portfolio with philosophy statement, sample syllabus, and course blueprint.</li>
                 <li><strong>Teaching Assistant Institute</strong>, Texas A&amp;M Center for Teaching Excellence, August 2024. Classroom management, inclusive instruction, and academic-integrity protocols.</li>
                 <li>Center for the Integration of Research, Teaching and Learning (CIRTL) Network programming.</li>
               </ul>
@@ -863,16 +863,17 @@
         <div class="container">
           <h2>News</h2>
           <ul class="news-list">
+            <li><time datetime="2026-12">Dec 2026</time><span>Physics-regularized graph neural surrogate for backward-facing step flow published in <em>Physics of Fluids</em> (vol. 38, issue 12, article 123614; published online December 11, 2026).</span></li>
             <li><time datetime="2026-12">Dec 2026</time><span>MIGONet published in <em>Transport Phenomena</em> (vol. 1, issue 4, article 20260133; published online December 2, 2026).</span></li>
             <li><time datetime="2026-11">Nov 2026</time><span>Physics-regularized graph neural surrogate for backward-facing step flow accepted in <em>Physics of Fluids</em>; completed all six milestone badges of the Texas A&amp;M Graduate Mentoring Academy.</span></li>
             <li><time datetime="2026-09">Sep 2026</time><span>Tree-stem fire-injury heat transfer model published in <em>International Communications in Heat and Mass Transfer</em> (vol. 180, article 112653).</span></li>
             <li><time datetime="2026-07">Jul 2026</time><span>Presented "A physics-assisted geometry-generalizable graph convolutional network for fluid flow" at WCCM-ECCOMAS 2026 in Munich, supported by Texas A&amp;M Graduate and Professional School travel awards.</span></li>
             <li><time datetime="2026-04">Apr 2026</time><span>Invited workshop "The Blueprint: Methodology and Experimental Design" for the Undergraduate Research Group at GIKI on April 19.</span></li>
-            <li><time datetime="2026-03">Mar 2026</time><span>Volunteered at the Texas Science and Engineering Fair through Spark! PK–12 outreach; three-dimensional gypsum board thermal response model published in <em>International Journal of Thermal Sciences</em>.</span></li>
           </ul>
           <details class="more-block">
-            <summary><span class="more-title">Earlier news</span> <span class="more-count">12</span></summary>
+            <summary><span class="more-title">Earlier news</span> <span class="more-count">13</span></summary>
             <ul class="news-list">
+              <li><time datetime="2026-03">Mar 2026</time><span>Volunteered at the Texas Science and Engineering Fair through Spark! PK–12 outreach; three-dimensional gypsum board thermal response model published in <em>International Journal of Thermal Sciences</em>.</span></li>
               <li><time datetime="2026-01">Jan 2026</time><span>ShockCast accepted at ICLR 2026; Use-Inspired Spotlight presentation at the RAISE AI Bridge Summit, Texas A&amp;M; metal hydride modeling review published in <em>Renewable and Sustainable Energy Reviews</em>.</span></li>
               <li><time datetime="2025-11">Nov 2025</time><span>Presented graph neural networks for heat transfer and fluid flow at ASME IMECE 2025, Memphis, with a departmental Graduate Student Travel Award.</span></li>
               <li><time datetime="2025-10">Oct 2025</time><span>ResMLP-GCN paper published in <em>Physics of Fluids</em>.</span></li>
@@ -932,7 +933,7 @@
     <footer class="site-footer">
       <div class="container footer-inner">
         <p>© <span data-year></span> Muhammad Hasnain</p>
-        <p>Last updated <time datetime="2026-12-16">December 2026</time></p>
+        <p>Last updated <time datetime="2026-12-17">December 2026</time></p>
       </div>
     </footer>
 

@@ -20,14 +20,16 @@ items:
       - label: arXiv:2611.05876
         url: https://arxiv.org/abs/2611.05876
   - category: journal
-    status: to appear
+    status: published
     selected: false
     authors: M. Hasnain, N. K. Anand, P. Kumar, A. Srinivasa, S. Ji
     title: A physics-regularized graph neural surrogate for flow and geometric
       parameters extrapolation over a backward-facing step flow
     venue: Physics of Fluids
-    details: Accepted November 2026
+    details: 38(12), 123614, 2026
     links:
+      - label: doi:10.1063/5.0360488
+        url: https://doi.org/10.1063/5.0360488
       - label: SSRN preprint doi:10.2139/ssrn.6446623
         url: https://dx.doi.org/10.2139/ssrn.6446623
   - category: journal
