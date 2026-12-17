@@ -30,8 +30,6 @@ items:
     links:
       - label: doi:10.1063/5.0360488
         url: https://doi.org/10.1063/5.0360488
-      - label: SSRN preprint doi:10.2139/ssrn.6446623
-        url: https://dx.doi.org/10.2139/ssrn.6446623
   - category: journal
     status: published
     selected: false
