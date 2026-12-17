@@ -20,7 +20,7 @@ areas:
       and for flow conditions outside that training set. I presented this work at WCCM-ECCOMAS 2026 and
       ASME IMECE 2025.
     links:
-      - "[Physics of Fluids 37, 107138 (2025)](https://doi.org/10.1063/5.0292956) · [Physics of Fluids 38, 123614 (2026)](https://doi.org/10.1063/5.0360488) · [SSRN preprint](https://dx.doi.org/10.2139/ssrn.6446623)"
+      - "[Physics of Fluids 37, 107138 (2025)](https://doi.org/10.1063/5.0292956) · [Physics of Fluids 38, 123614 (2026)](https://doi.org/10.1063/5.0360488)"
     figure:
       image: assets/images/figures/fig-resmlp-gcn.jpg
       width: 1400
@@ -48,12 +48,10 @@ areas:
           alt: Scatter of GNN-predicted versus OpenFOAM reattachment length colored by step height, with most points inside a 10 percent band, and box plots of relative error versus Reynolds number
         text: >-
           Illustrative animation. The paper reports reattachment across step heights varied by ±40%.
-        sources: "[Physics of Fluids 38, 123614 (2026)](https://doi.org/10.1063/5.0360488) · [SSRN preprint](https://dx.doi.org/10.2139/ssrn.6446623)."
+        sources: "[Physics of Fluids 38, 123614 (2026)](https://doi.org/10.1063/5.0360488)."
         video_links:
           - label: Physics of Fluids 38, 123614 (2026)
             url: https://doi.org/10.1063/5.0360488
-          - label: Preprint (SSRN)
-            url: https://dx.doi.org/10.2139/ssrn.6446623
 
   - title: MIGONet and solver-free operator learning
     text: >-
